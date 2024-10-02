@@ -89,4 +89,4 @@ If you are making a mod, you *must* ensure that all of your shortcut numbers of 
 This means that two traits may not have the same shortcut number, but a trait and a profession can, since they are not the same type.
 
 When selecting shortcut numbers, you should pick a very high random number and increment from there.
-This ensures that future updates do not break your mod JSON.
+This ensures that future updates do not create shortcut numbers that collide with and break your own shortcut numbers.

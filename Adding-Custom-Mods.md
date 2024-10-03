@@ -14,19 +14,20 @@ You can look through the data folder in the source for examples of this JSON sch
 A Project Zomboid mod.
 
 Must be an object/table with the following fields:
-| Property            | Type                      | Default    | Description                                                                           |
-|---------------------|---------------------------|------------|---------------------------------------------------------------------------------------|
-| `id`                | `String`                  |            | ID of the mod (should match file name).                                               |
-| `name`              | `String`                  |            | Name of the mod to be shown to the user.                                              |
-| `author`            | `String`                  |            | Name of the mod's author/authors.                                                     |
-| `requires`          | `Array<String>`           | `[]`       | Array of mod IDs for mods that must also be loaded alongside this mod.                |
-| `incompatible`      | `Array<String>`           | `[]`       | Array of mod IDs for mods that cannot be loaded alongside this mod.                   |
-| `workshop_id`       | `Integer`                 | *optional* | Workshop ID to which this mod belongs. Without this, a workshop link will not appear. |
-| `shortcut`          | `Integer`                 |            | Shortcut ID, a unique number used in place of the mod ID for generated links.         |
-| `traits`            | `Map<String, Trait>`      |            | Table of traits included/overwritten by this mod.                                     |
-| `professions`       | `Map<String, Profession>` |            | Table of professions included/overwritten by this mod.                                |
-| `mutual_exclusives` | `Array<[String, String]>` |            | Array of trait ID pairs which are mutually-exclusive.                                 |
-| `lang`              | `Map<String, String>`     |            | Table of lang keys and their associated text.                                         |
+| Property                     | Type                      | Default    | Description                                                                           |
+|------------------------------|---------------------------|------------|---------------------------------------------------------------------------------------|
+| `id`                         | `String`                  |            | ID of the mod (should match file name).                                               |
+| `name`                       | `String`                  |            | Name of the mod to be shown to the user.                                              |
+| `author`                     | `String`                  |            | Name of the mod's author/authors.                                                     |
+| `requires`                   | `Array<String>`           | `[]`       | Array of mod IDs for mods that must also be loaded alongside this mod.                |
+| `incompatible`               | `Array<String>`           | `[]`       | Array of mod IDs for mods that cannot be loaded alongside this mod.                   |
+| `workshop_id`                | `Integer`                 | *optional* | Workshop ID to which this mod belongs. Without this, a workshop link will not appear. |
+| `remove_default_professions` | `Boolean`                 | *optional* | Whether vanilla professions should be disabled when this mod is loaded.               |
+| `shortcut`                   | `Integer`                 |            | Shortcut ID, a unique number used in place of the mod ID for generated links.         |
+| `traits`                     | `Map<String, Trait>`      |            | Table of traits included/overwritten by this mod.                                     |
+| `professions`                | `Map<String, Profession>` |            | Table of professions included/overwritten by this mod.                                |
+| `mutual_exclusives`          | `Array<[String, String]>` |            | Array of trait ID pairs which are mutually-exclusive.                                 |
+| `lang`                       | `Map<String, String>`     |            | Table of lang keys and their associated text.                                         |
 
 ### `Trait` type
 A Project Zomboid trait.
